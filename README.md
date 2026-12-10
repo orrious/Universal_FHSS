@@ -9,6 +9,8 @@ It was designed for RTCM broadcast: one Base sends corrections, and multiple
 Rovers listen. The current Universal FHSS wire format has no Rover-to-Base
 packets, so it has no ACKs, retries, or bidirectional data path.
 
+[Full protocol specification and 1 W FCC design analysis](docs/shared_fhss_rtcm_long_frame_profile.md)
+
 ## Use the library
 
 - **Arduino.** Install the source ZIP as an Arduino library or pass this
