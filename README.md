@@ -3,7 +3,11 @@
 Universal FHSS is a shared packet codec, frequency schedule, and RadioLib
 transport for RTCM3 broadcast using SX1262 and SX1276 radios. The long-frame
 profile is used by the RTK Everywhere and standalone LoRaSerial development
-targets. One transmitting Base can serve multiple receive-only Rovers.
+targets.
+
+It was designed for RTCM broadcast: one Base sends corrections, and multiple
+Rovers listen. The current Universal FHSS wire format has no Rover-to-Base
+packets, so it has no ACKs, retries, or bidirectional data path.
 
 ## Use the library
 
